@@ -1,7 +1,7 @@
 # Wiki Home Page: Andrew Stephenson ID: 1234567
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc(Hons) Computing
-A paragraph of your interests in computing and why you enrolled in your course
+Lecturer for the module, interested in anything programming.
 ## CO453 Lesson : Fri 9-12pm Andrew Stephenson
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   
