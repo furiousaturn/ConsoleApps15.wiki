@@ -1,4 +1,4 @@
-# Wiki Home Page: Student Name ID: 1234567
+# Wiki Home Page: Andrew Stephenson ID: 1234567
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc(Hons) Computing
 A paragraph of your interests in computing and why you enrolled in your course
