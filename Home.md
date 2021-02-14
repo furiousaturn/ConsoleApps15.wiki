@@ -1,5 +1,4 @@
 # Wiki Home Page: Andrew Stephenson ID: 1234567
-[Under Development](https://github.com/DerekPeacock/VideosConsoleApps15)
 ## Course: BSc(Hons) Computing
 Lecturer for the module, interested in anything programming.
 ## CO453 Lesson : Fri 9-12pm Andrew Stephenson
